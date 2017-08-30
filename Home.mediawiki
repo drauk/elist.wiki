@@ -1,4 +1,4 @@
-Go package: elist.<br>
+Go package: '''elist'''.<br>
 Dr. Alan U. Kennington.
 
 The '''elist''' package implements the error-message-stack class '''Elist''', which
